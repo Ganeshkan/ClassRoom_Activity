@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CreateLead_with_ExcelData]" guice-stage="DEVELOPMENT" verbose="5">
+  <test thread-count="5" name="ExcelDataIntegration(failed)" verbose="5">
+    <parameter name="password" value="crmsfa"/>
+    <parameter name="url" value="http://leaftaps.com/opentaps/"/>
+    <parameter name="Browser" value="Chrome"/>
+    <parameter name="username" value="DemoSalesManager"/>
+    <classes>
+      <class name="week5.day2.CreateLead">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="launchBrowser"/>
+          <include name="runCreateLead"/>
+        </methods>
+      </class> <!-- week5.day2.CreateLead -->
+    </classes>
+  </test> <!-- ExcelDataIntegration(failed) -->
+</suite> <!-- Failed suite [CreateLead_with_ExcelData] -->

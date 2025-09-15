@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test1(failed)">
+    <parameter name="password" value="crmsfa"/>
+    <parameter name="url" value="http://leaftaps.com/opentaps/"/>
+    <parameter name="Browser" value="Chrome"/>
+    <parameter name="username" value="DemoSalesManager"/>
+    <classes>
+      <class name="week4.day2.leafTabs">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="createLead"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- week4.day2.leafTabs -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->
